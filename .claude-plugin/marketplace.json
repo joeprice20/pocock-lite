@@ -1,0 +1,13 @@
+{
+  "name": "joe-skills",
+  "owner": { "name": "Joe" },
+  "description": "Joe's trimmed skill set.",
+  "plugins": [
+    {
+      "name": "pocock-lite",
+      "source": "./",
+      "description": "grill-me, grill-with-docs and teach from Matt Pocock's skills, plus what they depend on.",
+      "category": "productivity"
+    }
+  ]
+}
